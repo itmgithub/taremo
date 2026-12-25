@@ -1,0 +1,10 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          # For `dart run drift_dev make-migrations`, see DEVELOPER.md §9.
+          databases:
+            taremo: lib/data/db/database.dart
+          schema_dir: drift_schemas/
+          test_dir: test/drift/

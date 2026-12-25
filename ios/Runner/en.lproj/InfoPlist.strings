@@ -1,0 +1,2 @@
+/* Shown when iOS asks for camera access (NSCameraUsageDescription in Info.plist). */
+"NSCameraUsageDescription" = "taremo uses the camera only to scan the QR code that completes a task. Images are never stored.";

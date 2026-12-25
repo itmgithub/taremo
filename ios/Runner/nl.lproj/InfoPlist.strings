@@ -1,0 +1,2 @@
+/* Getoond als iOS om cameratoegang vraagt (NSCameraUsageDescription in Info.plist). */
+"NSCameraUsageDescription" = "taremo gebruikt de camera alleen om de QR-code te scannen waarmee je een taak afrondt. Er worden geen beelden bewaard.";

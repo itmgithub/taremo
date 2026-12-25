@@ -1,0 +1,1220 @@
+{
+  "@@locale": "en",
+  "appTitle": "taremo",
+  "@appTitle": {
+    "description": "App name; never translated."
+  },
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Button"
+  },
+  "commonSave": "Save",
+  "@commonSave": {
+    "description": "Button"
+  },
+  "commonDelete": "Delete",
+  "@commonDelete": {
+    "description": "Button"
+  },
+  "commonDone": "Done",
+  "@commonDone": {
+    "description": "Button"
+  },
+  "commonAdd": "Add",
+  "@commonAdd": {
+    "description": "Button"
+  },
+  "commonEdit": "Edit",
+  "@commonEdit": {
+    "description": "Button"
+  },
+  "commonOk": "OK",
+  "@commonOk": {
+    "description": "Button"
+  },
+  "commonClose": "Close",
+  "@commonClose": {
+    "description": "Button"
+  },
+  "commonRetry": "Try again",
+  "@commonRetry": {
+    "description": "Button"
+  },
+  "commonOn": "On",
+  "@commonOn": {
+    "description": "Switch value"
+  },
+  "commonOff": "Off",
+  "@commonOff": {
+    "description": "Switch value"
+  },
+  "commonOptional": "Optional",
+  "@commonOptional": {
+    "description": "Field hint"
+  },
+  "commonRequired": "Required",
+  "@commonRequired": {
+    "description": "Validation"
+  },
+  "commonBack": "Back",
+  "@commonBack": {
+    "description": "Back button"
+  },
+  "taskListTitle": "taremo",
+  "@taskListTitle": {
+    "description": "Home screen title"
+  },
+  "taskListEmptyTitle": "No tasks yet",
+  "@taskListEmptyTitle": {
+    "description": "Empty state title"
+  },
+  "taskListEmptyBody": "Add tasks in Settings → Tasks.",
+  "@taskListEmptyBody": {
+    "description": "Empty state body"
+  },
+  "taskListScan": "Scan",
+  "@taskListScan": {
+    "description": "Scan button"
+  },
+  "taskListHistory": "History",
+  "@taskListHistory": {
+    "description": "History button"
+  },
+  "taskListSettings": "Settings",
+  "@taskListSettings": {
+    "description": "Settings button"
+  },
+  "taskListDue": "To do now",
+  "@taskListDue": {
+    "description": "Section header: tasks that can be completed now"
+  },
+  "taskListUpcoming": "Upcoming",
+  "@taskListUpcoming": {
+    "description": "Section header for upcoming tasks"
+  },
+  "taskListRepeats": "Repeats",
+  "@taskListRepeats": {
+    "description": "Accessibility label of the repeat icon"
+  },
+  "taskListTimeLimit": "Within {minutes} min",
+  "@taskListTimeLimit": {
+    "description": "Points time limit",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsTotal": "{count, plural, =1{1 point} other{{count} points}}",
+  "@pointsTotal": {
+    "description": "Points total",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsBadge": "+{count}",
+  "@pointsBadge": {
+    "description": "Points a task is worth",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsNextStep": "next step: {name} ({points})",
+  "@pointsNextStep": {
+    "description": "Next ladder step",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsTopReached": "{name} reached",
+  "@pointsTopReached": {
+    "description": "Highest step reached",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dateToday": "Today",
+  "@dateToday": {
+    "description": "Relative day"
+  },
+  "dateTomorrow": "Tomorrow",
+  "@dateTomorrow": {
+    "description": "Relative day"
+  },
+  "dateYesterday": "Yesterday",
+  "@dateYesterday": {
+    "description": "Relative day"
+  },
+  "scannerTitle": "Scan QR code",
+  "@scannerTitle": {
+    "description": "Scanner title"
+  },
+  "scannerTitleForTask": "Scan: {name}",
+  "@scannerTitleForTask": {
+    "description": "Scanner title for one task",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerHint": "Point the camera at the task's QR code.",
+  "@scannerHint": {
+    "description": "Scanner hint"
+  },
+  "scannerTorch": "Flashlight",
+  "@scannerTorch": {
+    "description": "Torch button"
+  },
+  "scannerNoPermissionTitle": "Camera access needed",
+  "@scannerNoPermissionTitle": {
+    "description": "Camera denied title"
+  },
+  "scannerNoPermissionBody": "Allow camera access in Settings to scan QR codes.",
+  "@scannerNoPermissionBody": {
+    "description": "Camera denied body"
+  },
+  "scannerOpenSettings": "Open Settings",
+  "@scannerOpenSettings": {
+    "description": "Button to open system settings"
+  },
+  "scanCompletedTitle": "Well done!",
+  "@scanCompletedTitle": {
+    "description": "Task completed title"
+  },
+  "scanCompletedBody": "“{name}” is done.",
+  "@scanCompletedBody": {
+    "description": "Task completed",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanPointsEarned": "{count, plural, =1{You earned 1 point.} other{You earned {count} points.}}",
+  "@scanPointsEarned": {
+    "description": "Points earned",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanPointsMissed": "Too late for points this time.",
+  "@scanPointsMissed": {
+    "description": "Completed after the time limit"
+  },
+  "scanTooEarlyTitle": "Not yet",
+  "@scanTooEarlyTitle": {
+    "description": "Scan too early title"
+  },
+  "scanTooEarlyBody": "“{name}” is not due yet (next: {when}). The attempt has been logged.",
+  "@scanTooEarlyBody": {
+    "description": "Scan too early",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "scanExpiredTitle": "Too late",
+  "@scanExpiredTitle": {
+    "description": "Scan expired title"
+  },
+  "scanExpiredBody": "“{name}” can no longer be completed. The attempt has been logged.",
+  "@scanExpiredBody": {
+    "description": "Scan expired",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanUnknownTitle": "Unknown code",
+  "@scanUnknownTitle": {
+    "description": "Unknown code title"
+  },
+  "scanUnknownBody": "This QR code does not belong to any task.",
+  "@scanUnknownBody": {
+    "description": "Unknown code body"
+  },
+  "scanWrongTaskTitle": "Wrong task",
+  "@scanWrongTaskTitle": {
+    "description": "Wrong task title"
+  },
+  "scanWrongTaskBody": "This QR code belongs to another task.",
+  "@scanWrongTaskBody": {
+    "description": "Wrong task body"
+  },
+  "historyTitle": "History",
+  "@historyTitle": {
+    "description": "History title"
+  },
+  "historyFilterAll": "All",
+  "@historyFilterAll": {
+    "description": "Filter"
+  },
+  "historyFilterCompleted": "Completed",
+  "@historyFilterCompleted": {
+    "description": "Filter"
+  },
+  "historyFilterMissed": "Missed",
+  "@historyFilterMissed": {
+    "description": "Filter"
+  },
+  "historyEmpty": "Nothing here yet.",
+  "@historyEmpty": {
+    "description": "Empty history"
+  },
+  "historyScheduled": "Scheduled {time}",
+  "@historyScheduled": {
+    "description": "Scheduled time",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "historyCompletedAt": "Done {time}",
+  "@historyCompletedAt": {
+    "description": "Completion time",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "historyNotDone": "Not done",
+  "@historyNotDone": {
+    "description": "Missed occurrence"
+  },
+  "historyScanTooEarly": "Tried too early ({time})",
+  "@historyScanTooEarly": {
+    "description": "Ignored scan",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "historyScanExpired": "Tried too late ({time})",
+  "@historyScanExpired": {
+    "description": "Ignored scan",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ladderTitle": "Score ladder",
+  "@ladderTitle": {
+    "description": "Ladder title"
+  },
+  "ladderEmpty": "No steps yet.",
+  "@ladderEmpty": {
+    "description": "Empty ladder"
+  },
+  "ladderPoints": "{count, plural, =1{1 point} other{{count} points}}",
+  "@ladderPoints": {
+    "description": "Step points",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ladderReached": "Reached",
+  "@ladderReached": {
+    "description": "Step reached"
+  },
+  "ladderCurrent": "Current step",
+  "@ladderCurrent": {
+    "description": "On the read-only ladder: the highest step reached, i.e. where the user is now"
+  },
+  "ladderStepDescriptionTooLong": "Use at most {max} characters.",
+  "@ladderStepDescriptionTooLong": {
+    "description": "Validation of the ladder step description",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ladderStepNew": "New step",
+  "@ladderStepNew": {
+    "description": "Editor title"
+  },
+  "ladderStepEdit": "Edit step",
+  "@ladderStepEdit": {
+    "description": "Editor title"
+  },
+  "ladderStepPoints": "Points",
+  "@ladderStepPoints": {
+    "description": "Field"
+  },
+  "ladderStepName": "Name",
+  "@ladderStepName": {
+    "description": "Field"
+  },
+  "ladderStepDescription": "Short description",
+  "@ladderStepDescription": {
+    "description": "Field"
+  },
+  "ladderStepDuplicate": "There is already a step with {points} points.",
+  "@ladderStepDuplicate": {
+    "description": "Validation",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "ladderStepInvalidPoints": "Enter a number greater than 0.",
+  "@ladderStepInvalidPoints": {
+    "description": "Validation"
+  },
+  "ladderStepDeleteConfirm": "Delete step “{name}”?",
+  "@ladderStepDeleteConfirm": {
+    "description": "Confirm",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title"
+  },
+  "settingsGeneral": "General",
+  "@settingsGeneral": {
+    "description": "Section"
+  },
+  "settingsManagement": "Management",
+  "@settingsManagement": {
+    "description": "Section"
+  },
+  "settingsInfo": "Information",
+  "@settingsInfo": {
+    "description": "Section"
+  },
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {
+    "description": "Item"
+  },
+  "settingsLanguageSystem": "System",
+  "@settingsLanguageSystem": {
+    "description": "Option"
+  },
+  "settingsAppearance": "Appearance",
+  "@settingsAppearance": {
+    "description": "Item"
+  },
+  "settingsAppearanceSystem": "System",
+  "@settingsAppearanceSystem": {
+    "description": "Option"
+  },
+  "settingsAppearanceLight": "Light",
+  "@settingsAppearanceLight": {
+    "description": "Option"
+  },
+  "settingsAppearanceDark": "Dark",
+  "@settingsAppearanceDark": {
+    "description": "Option"
+  },
+  "settingsTasks": "Tasks",
+  "@settingsTasks": {
+    "description": "Item"
+  },
+  "settingsLadder": "Score ladder",
+  "@settingsLadder": {
+    "description": "Item"
+  },
+  "settingsBackup": "Make backup",
+  "@settingsBackup": {
+    "description": "Button: save the tasks and ladder to a file"
+  },
+  "settingsBackupDone": "Backup saved.",
+  "@settingsBackupDone": {
+    "description": "Toast"
+  },
+  "settingsRestore": "Restore backup",
+  "@settingsRestore": {
+    "description": "Button: replace tasks and ladder by those in a backup file"
+  },
+  "settingsBackupFooter": "A backup contains your tasks and score ladder, not your points, history or password.",
+  "@settingsBackupFooter": {
+    "description": "Footer below the management section"
+  },
+  "settingsRestoreConfirm": "Replace your tasks and score ladder with the {tasks, plural, =1{1 task} other{{tasks} tasks}} and {steps, plural, =1{1 ladder step} other{{steps} ladder steps}} in this backup? Your points and history are kept.",
+  "@settingsRestoreConfirm": {
+    "description": "Confirmation before restoring",
+    "placeholders": {
+      "tasks": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsRestoreReplace": "Replace",
+  "@settingsRestoreReplace": {
+    "description": "Confirm button"
+  },
+  "settingsRestoreDone": "Backup restored.",
+  "@settingsRestoreDone": {
+    "description": "Toast"
+  },
+  "settingsRestoreInvalidTitle": "Not a taremo backup",
+  "@settingsRestoreInvalidTitle": {
+    "description": "Dialog title"
+  },
+  "settingsRestoreInvalid": "This file cannot be restored. Nothing has been changed.",
+  "@settingsRestoreInvalid": {
+    "description": "Dialog message"
+  },
+  "settingsResetPoints": "Reset points",
+  "@settingsResetPoints": {
+    "description": "Item"
+  },
+  "settingsResetPointsConfirm": "Set your points total back to 0?",
+  "@settingsResetPointsConfirm": {
+    "description": "Confirm"
+  },
+  "settingsResetPointsDone": "Points have been reset.",
+  "@settingsResetPointsDone": {
+    "description": "Feedback"
+  },
+  "settingsClearHistory": "Clear history",
+  "@settingsClearHistory": {
+    "description": "Item"
+  },
+  "settingsClearHistoryConfirm": "Delete all entries in the history? Your points are kept.",
+  "@settingsClearHistoryConfirm": {
+    "description": "Confirm"
+  },
+  "settingsClearHistoryDone": "The history has been cleared.",
+  "@settingsClearHistoryDone": {
+    "description": "Feedback"
+  },
+  "settingsSecurity": "Password",
+  "@settingsSecurity": {
+    "description": "Item"
+  },
+  "settingsPermissions": "Permissions",
+  "@settingsPermissions": {
+    "description": "Item"
+  },
+  "settingsAbout": "About",
+  "@settingsAbout": {
+    "description": "Item"
+  },
+  "settingsLocked": "Locked",
+  "@settingsLocked": {
+    "description": "Accessibility label for lock icon"
+  },
+  "lockTitle": "Enter password",
+  "@lockTitle": {
+    "description": "Prompt title"
+  },
+  "lockMessage": "This part of Settings is protected.",
+  "@lockMessage": {
+    "description": "Prompt body"
+  },
+  "lockPassword": "Password",
+  "@lockPassword": {
+    "description": "Field"
+  },
+  "lockUnlock": "Unlock",
+  "@lockUnlock": {
+    "description": "Button"
+  },
+  "lockWrong": "Wrong password. Try again in {seconds} s.",
+  "@lockWrong": {
+    "description": "Error",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "lockWait": "Too many attempts. Try again in {seconds} s.",
+  "@lockWait": {
+    "description": "Error",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "securityTitle": "Password",
+  "@securityTitle": {
+    "description": "Title"
+  },
+  "securityNone": "No password is set. Anyone can manage tasks, the ladder and points.",
+  "@securityNone": {
+    "description": "Explanation"
+  },
+  "securitySet": "A password protects tasks, the score ladder, resetting points and clearing the history.",
+  "@securitySet": {
+    "description": "Explanation"
+  },
+  "securitySetPassword": "Set password",
+  "@securitySetPassword": {
+    "description": "Button"
+  },
+  "securityChangePassword": "Change password",
+  "@securityChangePassword": {
+    "description": "Button"
+  },
+  "securityRemovePassword": "Remove password",
+  "@securityRemovePassword": {
+    "description": "Button"
+  },
+  "securityRemoveConfirm": "Remove the password? Everyone can then manage tasks and points.",
+  "@securityRemoveConfirm": {
+    "description": "Confirm"
+  },
+  "securityNewPassword": "New password",
+  "@securityNewPassword": {
+    "description": "Field"
+  },
+  "securityRepeatPassword": "Repeat password",
+  "@securityRepeatPassword": {
+    "description": "Field"
+  },
+  "securityMismatch": "The passwords do not match.",
+  "@securityMismatch": {
+    "description": "Validation"
+  },
+  "securityTooShort": "Use at least 4 characters.",
+  "@securityTooShort": {
+    "description": "Validation"
+  },
+  "securityForgotWarning": "A forgotten password cannot be recovered. The only option is to reinstall the app, which deletes all data.",
+  "@securityForgotWarning": {
+    "description": "Warning"
+  },
+  "securitySaved": "The password has been saved.",
+  "@securitySaved": {
+    "description": "Feedback"
+  },
+  "permissionsTitle": "Permissions",
+  "@permissionsTitle": {
+    "description": "Title"
+  },
+  "permissionsIntro": "taremo needs these permissions to sound alarms on time, also when the app is closed.",
+  "@permissionsIntro": {
+    "description": "Explanation"
+  },
+  "permissionsNotifications": "Notifications",
+  "@permissionsNotifications": {
+    "description": "Item"
+  },
+  "permissionsExactAlarms": "Alarms & reminders",
+  "@permissionsExactAlarms": {
+    "description": "Item"
+  },
+  "permissionsCamera": "Camera",
+  "@permissionsCamera": {
+    "description": "Item"
+  },
+  "permissionsGranted": "Allowed",
+  "@permissionsGranted": {
+    "description": "State"
+  },
+  "permissionsDenied": "Not allowed",
+  "@permissionsDenied": {
+    "description": "State"
+  },
+  "permissionsRequest": "Allow",
+  "@permissionsRequest": {
+    "description": "Button"
+  },
+  "permissionsOpenSettings": "Open system settings",
+  "@permissionsOpenSettings": {
+    "description": "Button"
+  },
+  "permissionsBatteryTitle": "Battery saving",
+  "@permissionsBatteryTitle": {
+    "description": "Item"
+  },
+  "permissionsBatteryBody": "Some phones (e.g. Xiaomi, Huawei, OnePlus, Samsung) stop apps to save battery. If alarms arrive late, turn battery optimisation off for taremo.",
+  "@permissionsBatteryBody": {
+    "description": "Explanation"
+  },
+  "permissionsIosSilent": "When your iPhone is on silent, you will not hear the alarm sound. Allow Time Sensitive Notifications so alarms come through Focus modes.",
+  "@permissionsIosSilent": {
+    "description": "Explanation"
+  },
+  "permissionsWarning": "Some permissions are missing; alarms may not work.",
+  "@permissionsWarning": {
+    "description": "Warning on settings screen"
+  },
+  "tasksTitle": "Tasks",
+  "@tasksTitle": {
+    "description": "Title"
+  },
+  "tasksEmpty": "No tasks yet. Tap + to add one.",
+  "@tasksEmpty": {
+    "description": "Empty"
+  },
+  "tasksInactive": "Inactive",
+  "@tasksInactive": {
+    "description": "Badge"
+  },
+  "tasksDeleteConfirm": "Delete “{name}”? Its history is kept.",
+  "@tasksDeleteConfirm": {
+    "description": "Confirm",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskEditorNew": "New task",
+  "@taskEditorNew": {
+    "description": "Title"
+  },
+  "taskEditorEdit": "Edit task",
+  "@taskEditorEdit": {
+    "description": "Title"
+  },
+  "taskEditorSectionTask": "Task",
+  "@taskEditorSectionTask": {
+    "description": "Section"
+  },
+  "taskEditorName": "Name",
+  "@taskEditorName": {
+    "description": "Field"
+  },
+  "taskEditorDescription": "Description",
+  "@taskEditorDescription": {
+    "description": "Field"
+  },
+  "taskEditorCode": "Code word or phrase",
+  "@taskEditorCode": {
+    "description": "Field"
+  },
+  "taskEditorCodeHint": "The text in the QR code: one word or sentence, exactly as here. Capitals and spaces inside the code count.",
+  "@taskEditorCodeHint": {
+    "description": "Hint"
+  },
+  "taskEditorGenerate": "Generate",
+  "@taskEditorGenerate": {
+    "description": "Button"
+  },
+  "taskEditorSectionSchedule": "Schedule",
+  "@taskEditorSectionSchedule": {
+    "description": "Section"
+  },
+  "taskEditorRepeat": "Repeat",
+  "@taskEditorRepeat": {
+    "description": "Field"
+  },
+  "scheduleOnce": "Once",
+  "@scheduleOnce": {
+    "description": "Option"
+  },
+  "scheduleDaily": "Daily",
+  "@scheduleDaily": {
+    "description": "Option"
+  },
+  "scheduleInterval": "Interval",
+  "@scheduleInterval": {
+    "description": "Option"
+  },
+  "scheduleWeekly": "Weekly",
+  "@scheduleWeekly": {
+    "description": "Option"
+  },
+  "scheduleMonthly": "Monthly",
+  "@scheduleMonthly": {
+    "description": "Option"
+  },
+  "scheduleAdvanced": "Advanced (cron)",
+  "@scheduleAdvanced": {
+    "description": "Option"
+  },
+  "scheduleDateTime": "Date and time",
+  "@scheduleDateTime": {
+    "description": "Field"
+  },
+  "scheduleTimes": "Times",
+  "@scheduleTimes": {
+    "description": "Field"
+  },
+  "scheduleAddTime": "Add time",
+  "@scheduleAddTime": {
+    "description": "Button"
+  },
+  "scheduleEvery": "Every",
+  "@scheduleEvery": {
+    "description": "Field"
+  },
+  "scheduleEveryMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "@scheduleEveryMinutes": {
+    "description": "Interval option",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleEveryHours": "{count, plural, =1{1 hour} other{{count} hours}}",
+  "@scheduleEveryHours": {
+    "description": "Interval option",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduleFrom": "From",
+  "@scheduleFrom": {
+    "description": "Field"
+  },
+  "scheduleUntil": "Until",
+  "@scheduleUntil": {
+    "description": "Field"
+  },
+  "scheduleDays": "Days",
+  "@scheduleDays": {
+    "description": "Field"
+  },
+  "scheduleDaysOfMonth": "Days of the month",
+  "@scheduleDaysOfMonth": {
+    "description": "Field"
+  },
+  "scheduleDay31Note": "Days that do not exist in a month are skipped.",
+  "@scheduleDay31Note": {
+    "description": "Note"
+  },
+  "scheduleCron": "Cron expressions",
+  "@scheduleCron": {
+    "description": "Field"
+  },
+  "scheduleCronHint": "minute hour day month weekday, one per line",
+  "@scheduleCronHint": {
+    "description": "Hint"
+  },
+  "scheduleCronInvalid": "Invalid cron expression.",
+  "@scheduleCronInvalid": {
+    "description": "Validation"
+  },
+  "scheduleNextTimes": "Next times",
+  "@scheduleNextTimes": {
+    "description": "Preview header"
+  },
+  "scheduleNoNextTimes": "No upcoming times.",
+  "@scheduleNoNextTimes": {
+    "description": "Preview empty"
+  },
+  "scheduleStarts": "Starts",
+  "@scheduleStarts": {
+    "description": "Field"
+  },
+  "scheduleEnds": "Ends",
+  "@scheduleEnds": {
+    "description": "Field"
+  },
+  "scheduleNoEnd": "Never",
+  "@scheduleNoEnd": {
+    "description": "Option"
+  },
+  "scheduleEndDate": "End date",
+  "@scheduleEndDate": {
+    "description": "Field"
+  },
+  "taskEditorSectionPoints": "Points",
+  "@taskEditorSectionPoints": {
+    "description": "Section"
+  },
+  "taskEditorEarnPoints": "Earn points",
+  "@taskEditorEarnPoints": {
+    "description": "Switch"
+  },
+  "taskEditorPoints": "Points",
+  "@taskEditorPoints": {
+    "description": "Field"
+  },
+  "taskEditorTimeLimit": "Time limit",
+  "@taskEditorTimeLimit": {
+    "description": "Switch"
+  },
+  "taskEditorTimeLimitMinutes": "Within (minutes)",
+  "@taskEditorTimeLimitMinutes": {
+    "description": "Field"
+  },
+  "taskEditorTimeLimitHint": "Only award points when completed within this many minutes after the scheduled time.",
+  "@taskEditorTimeLimitHint": {
+    "description": "Hint"
+  },
+  "taskEditorSectionAlarm": "Alarm",
+  "@taskEditorSectionAlarm": {
+    "description": "Section"
+  },
+  "taskEditorRepeatAlarm": "Repeat alarm",
+  "@taskEditorRepeatAlarm": {
+    "description": "Switch"
+  },
+  "taskEditorRepeatAlarmHint": "Repeats {count, plural, =1{once} other{{count} times}}, every {minutes} min, until the task is completed or too late.",
+  "@taskEditorRepeatAlarmHint": {
+    "description": "Hint",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "taskEditorRepeatCount": "Times",
+  "@taskEditorRepeatCount": {
+    "description": "How many times the alarm repeats"
+  },
+  "taskEditorActive": "Active",
+  "@taskEditorActive": {
+    "description": "Switch"
+  },
+  "taskEditorErrorName": "Enter a name.",
+  "@taskEditorErrorName": {
+    "description": "Validation"
+  },
+  "taskEditorErrorCode": "Enter a code word or phrase.",
+  "@taskEditorErrorCode": {
+    "description": "Validation"
+  },
+  "taskEditorErrorCodeTaken": "Another task already uses this code.",
+  "@taskEditorErrorCodeTaken": {
+    "description": "Validation"
+  },
+  "taskEditorErrorSchedule": "Check the schedule.",
+  "@taskEditorErrorSchedule": {
+    "description": "Validation"
+  },
+  "taskEditorErrorPast": "Choose a moment in the future.",
+  "@taskEditorErrorPast": {
+    "description": "Validation"
+  },
+  "taskEditorErrorNumber": "Enter a number greater than 0.",
+  "@taskEditorErrorNumber": {
+    "description": "Validation"
+  },
+  "taskEditorDiscard": "Discard changes?",
+  "@taskEditorDiscard": {
+    "description": "Confirm"
+  },
+  "taskEditorDiscardAction": "Discard",
+  "@taskEditorDiscardAction": {
+    "description": "Button"
+  },
+  "aboutTitle": "About",
+  "@aboutTitle": {
+    "description": "Title"
+  },
+  "aboutTagline": "Task Reminder and Motivator",
+  "@aboutTagline": {
+    "description": "Expansion of the app name; not translated."
+  },
+  "aboutVersion": "Version",
+  "@aboutVersion": {
+    "description": "Item"
+  },
+  "aboutVersionValue": "v{version} ({build})",
+  "@aboutVersionValue": {
+    "description": "Version and build",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutDeveloper": "Developer",
+  "@aboutDeveloper": {
+    "description": "Item"
+  },
+  "aboutEmail": "Email",
+  "@aboutEmail": {
+    "description": "Item"
+  },
+  "aboutLicense": "License",
+  "@aboutLicense": {
+    "description": "Item"
+  },
+  "aboutThirdParty": "Third party dependencies",
+  "@aboutThirdParty": {
+    "description": "Item; kept in English on purpose."
+  },
+  "thirdPartyTitle": "Third party dependencies",
+  "@thirdPartyTitle": {
+    "description": "Title; kept in English on purpose."
+  },
+  "thirdPartyVersion": "Version {version}",
+  "@thirdPartyVersion": {
+    "description": "Subtitle",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationChannelName": "Task alarms",
+  "@notificationChannelName": {
+    "description": "Android channel name"
+  },
+  "notificationChannelDescription": "Alarms for tasks that are due.",
+  "@notificationChannelDescription": {
+    "description": "Android channel description"
+  },
+  "notificationDefaultBody": "Time for your task.",
+  "@notificationDefaultBody": {
+    "description": "Notification body without description"
+  },
+  "notificationRepeatPrefix": "Reminder: ",
+  "@notificationRepeatPrefix": {
+    "description": "Prefix for repeated alarms"
+  },
+  "notificationCompleteAction": "Complete",
+  "@notificationCompleteAction": {
+    "description": "Notification action that opens the task to complete it"
+  },
+  "weekdayShort1": "Mon",
+  "@weekdayShort1": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort2": "Tue",
+  "@weekdayShort2": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort3": "Wed",
+  "@weekdayShort3": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort4": "Thu",
+  "@weekdayShort4": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort5": "Fri",
+  "@weekdayShort5": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort6": "Sat",
+  "@weekdayShort6": {
+    "description": "Short weekday name"
+  },
+  "weekdayShort7": "Sun",
+  "@weekdayShort7": {
+    "description": "Short weekday name"
+  },
+  "scannerUnusableTitle": "Code cannot be used",
+  "@scannerUnusableTitle": {
+    "description": "Task editor: the scanned QR code is not a valid code word or phrase"
+  },
+  "scannerUnusableBody": "This QR code is empty or has more than one line of text. Scan another QR code.",
+  "@scannerUnusableBody": {
+    "description": "Task editor: the scanned QR code is not a valid code word or phrase"
+  },
+  "scannerEnterCode": "Enter code",
+  "@scannerEnterCode": {
+    "description": "Only when enabled in Settings: type the QR code's text instead of scanning."
+  },
+  "settingsManualCodeEntry": "Type code instead of scanning",
+  "settingsManualCodeEntryHint": "Shows “Enter code” in the scanner, so a task can be completed without its QR code.",
+  "@settingsManualCodeEntry": {
+    "description": "Switch in Settings → Management; password-protected, off by default"
+  },
+  "@settingsManualCodeEntryHint": {
+    "description": "Explanation under the switch"
+  },
+  "permissionsFullScreen": "Full screen over the lock screen",
+  "@permissionsFullScreen": {
+    "description": "Permission row (Android 14+): alarms may show full screen"
+  },
+  "permissionsBatteryOptimization": "Battery optimisation",
+  "@permissionsBatteryOptimization": {
+    "description": "Row: battery optimisation for this app (Android)"
+  },
+  "permissionsBatteryOn": "On",
+  "@permissionsBatteryOn": {
+    "description": "Battery optimisation is on (alarms may be delayed)"
+  },
+  "permissionsBatteryOff": "Off",
+  "@permissionsBatteryOff": {
+    "description": "Battery optimisation is off for taremo (good)"
+  },
+  "onboardingTitle": "Set up alarms",
+  "@onboardingTitle": {
+    "description": "Title of the screen that explains permissions before asking"
+  },
+  "onboardingIntro": "At the planned moment taremo sounds an alarm with the task's name. For that, the app needs a few permissions; your phone asks for them next.",
+  "@onboardingIntro": {
+    "description": "Explanation"
+  },
+  "onboardingNotifications": "To show the alarm and the task's name, also when the app is closed.",
+  "@onboardingNotifications": {
+    "description": "Why notifications are needed"
+  },
+  "onboardingExactAlarms": "So the alarm goes off on the minute.",
+  "@onboardingExactAlarms": {
+    "description": "Why exact alarms are needed (Android)"
+  },
+  "onboardingFullScreen": "So the alarm appears over the lock screen.",
+  "@onboardingFullScreen": {
+    "description": "Why full-screen alarms are needed (Android 14+)"
+  },
+  "onboardingContinue": "Continue",
+  "@onboardingContinue": {
+    "description": "Button: ask for the permissions now"
+  },
+  "onboardingLater": "Not now",
+  "@onboardingLater": {
+    "description": "Button: skip; Settings shows a warning while permissions are missing"
+  },
+  "tasksAlarmLimit": "Your phone can plan only {count} alarms ahead. With these tasks that reaches until {time}. Open taremo at least once a day, so later alarms are planned too.",
+  "@tasksAlarmLimit": {
+    "description": "Warning on the task list when the platform limit (64 on iOS) cuts the planned alarms short",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String",
+        "example": "tomorrow 14:00"
+      }
+    }
+  },
+  "taskTypeQrCode": "QR code",
+  "@taskTypeQrCode": {
+    "description": "Task type: completed by scanning a QR code"
+  },
+  "taskTypeTaskCode": "Task code",
+  "@taskTypeTaskCode": {
+    "description": "Task type: completed by typing a code"
+  },
+  "taskEditorSectionCompletion": "Completing",
+  "@taskEditorSectionCompletion": {
+    "description": "Editor section: how the task is completed"
+  },
+  "taskEditorType": "Task type",
+  "@taskEditorType": {
+    "description": "Row to choose how the task is completed"
+  },
+  "taskEditorTypeQrCodeHint": "You complete this task by scanning its QR code.",
+  "@taskEditorTypeQrCodeHint": {
+    "description": "Explains the QR code task type"
+  },
+  "taskEditorTypeTaskCodeHint": "You complete this task by typing the task code. Someone else can do this, for example after checking that the task was done. Tasks may share a code.",
+  "@taskEditorTypeTaskCodeHint": {
+    "description": "Explains the task code task type"
+  },
+  "taskEditorTaskCodeHint": "One word, number or sentence. Capitals and spaces inside the code count.",
+  "@taskEditorTaskCodeHint": {
+    "description": "Helper of the task code field"
+  },
+  "taskEditorErrorTaskCode": "Enter a task code.",
+  "@taskEditorErrorTaskCode": {
+    "description": "Validation error"
+  },
+  "taskEditorSectionLate": "Too late",
+  "@taskEditorSectionLate": {
+    "description": "Editor section: when the task is too late"
+  },
+  "taskEditorLateAfter": "Too late after",
+  "@taskEditorLateAfter": {
+    "description": "Row to choose when the task is too late"
+  },
+  "taskEditorLateNever": "Never",
+  "@taskEditorLateNever": {
+    "description": "The task is never too late"
+  },
+  "taskEditorLateHint": "After this time the task can no longer be completed and counts as missed.",
+  "@taskEditorLateHint": {
+    "description": "Explains the too-late time"
+  },
+  "taskEditorLateReminderHint": "The time cannot be shorter than the last reminder ({minutes} min).",
+  "@taskEditorLateReminderHint": {
+    "description": "Shown while the alarm repeats",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "taskEditorLateNeverHint": "The task can be completed at any time after it starts.",
+  "@taskEditorLateNeverHint": {
+    "description": "One-time task that is never too late"
+  },
+  "taskEditorLateNeverRecurringHint": "The task can be completed at any time after it starts, until its next moment.",
+  "@taskEditorLateNeverRecurringHint": {
+    "description": "Recurring task that is never too late"
+  },
+  "taskEditorErrorLate": "Choose a time that is not before the last reminder.",
+  "@taskEditorErrorLate": {
+    "description": "Validation error"
+  },
+  "taskListDueBy": "Due by: {when}",
+  "@taskListDueBy": {
+    "description": "Until when a task that is due can be completed",
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "taskCodeTitle": "Complete task",
+  "@taskCodeTitle": {
+    "description": "Title of the screen to type a task code"
+  },
+  "taskCodeHint": "Type the task code to complete this task.",
+  "@taskCodeHint": {
+    "description": "Explanation on the task code screen"
+  },
+  "taskCodeField": "Task code",
+  "@taskCodeField": {
+    "description": "Label of the task code field"
+  },
+  "taskCodeShow": "Show code",
+  "@taskCodeShow": {
+    "description": "Button that shows the typed code"
+  },
+  "taskCodeHide": "Hide code",
+  "@taskCodeHide": {
+    "description": "Button that hides the typed code"
+  },
+  "taskCodeSubmit": "Complete",
+  "@taskCodeSubmit": {
+    "description": "Button that checks the typed task code"
+  },
+  "scanWrongTaskCodeTitle": "Wrong code",
+  "@scanWrongTaskCodeTitle": {
+    "description": "Message title"
+  },
+  "scanWrongTaskCodeBody": "This is not the code of this task.",
+  "@scanWrongTaskCodeBody": {
+    "description": "Message after a wrong task code"
+  },
+  "aboutCopyright": "Copyright",
+  "@aboutCopyright": {
+    "description": "Row label in About"
+  }
+}

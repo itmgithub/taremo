@@ -1,0 +1,75 @@
+# taremo: Flutter app for Android and iOS.
+# Platform-specific rules live in android/.gitignore and ios/.gitignore.
+
+# --- OS / editors -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+*.pyc
+.history/
+.idea/
+*.iml
+*.ipr
+*.iws
+# Shared VS Code settings (launch configs, recommended extensions) are kept;
+# personal settings are not.
+.vscode/*
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- Flutter / Dart -----------------------------------------------------------
+# fvm's local SDK link; .fvmrc itself is committed.
+.fvm/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+**/doc/api/
+.widget_preview/
+migrate_working_dir/
+# pubspec.lock IS committed: this is an app, builds must be reproducible.
+
+# Generated code that is rebuilt by build_runner / gen-l10n.
+# assets/third_party_licenses.json is committed on purpose (see DEVELOPER.md §13).
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+lib/l10n/generated/
+
+# Tests and coverage
+/coverage/
+test/**/failures/
+
+# Symbolication / obfuscation output of release builds
+app.*.symbols
+app.*.map.json
+/debug-info/
+
+# --- Android ------------------------------------------------------------------
+/android/app/debug
+/android/app/profile
+/android/app/release
+# Signing secrets: never commit.
+/android/key.properties
+*.keystore
+*.jks
+
+# --- iOS / Xcode --------------------------------------------------------------
+**/ios/Flutter/.last_build_id
+xcuserdata/
+*.xcuserstate
+DerivedData/
+# Signing / App Store secrets: never commit.
+*.mobileprovision
+*.p12
+*.p8
+*.cer
+ExportOptions.plist
+
+# --- Secrets ------------------------------------------------------------------
+.env
+.env.*

@@ -1,0 +1,22 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - lib/generated/**
+    - "**/*.g.dart"
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    # Public API docs are required in domain/ and services/ by convention
+    # (see DEVELOPER.md §7), not for every widget.
+    public_member_api_docs: false
+    # Keep the classic `ClassName(...)` constructor syntax; it is what most
+    # Flutter developers know.
+    unnecessary_type_name_in_constructor: false

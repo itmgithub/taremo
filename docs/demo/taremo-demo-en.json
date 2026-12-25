@@ -1,0 +1,182 @@
+{
+  "format": "taremo-backup",
+  "version": 2,
+  "createdAt": "2026-12-20T00:00:00.000Z",
+  "tasks": [
+    {
+      "name": "Water the plants",
+      "completion": {
+        "type": "qrCode",
+        "code": "plants"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "daily",
+          "times": [
+            "08:00"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 2,
+      "repeatAlarm": true,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": 240,
+      "active": true
+    },
+    {
+      "name": "Brush teeth",
+      "completion": {
+        "type": "qrCode",
+        "code": "teeth"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "daily",
+          "times": [
+            "07:30",
+            "19:30"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 1,
+      "pointsWindowMinutes": 30,
+      "repeatAlarm": true,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": 60,
+      "active": true
+    },
+    {
+      "name": "Take vitamins",
+      "completion": {
+        "type": "qrCode",
+        "code": "vitamins"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "daily",
+          "times": [
+            "08:30"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 1,
+      "repeatAlarm": false,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": 60,
+      "active": true
+    },
+    {
+      "name": "Homework",
+      "completion": {
+        "type": "taskCode",
+        "code": "2468"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "weekly",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "times": [
+            "16:00"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 3,
+      "pointsWindowMinutes": 60,
+      "repeatAlarm": true,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": 60,
+      "active": true
+    },
+    {
+      "name": "Empty the dishwasher",
+      "completion": {
+        "type": "qrCode",
+        "code": "dishes"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "daily",
+          "times": [
+            "18:30"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 2,
+      "repeatAlarm": false,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": 60,
+      "active": true
+    },
+    {
+      "name": "Put out the bins",
+      "completion": {
+        "type": "qrCode",
+        "code": "bins"
+      },
+      "schedule": {
+        "type": "recurring",
+        "preset": {
+          "kind": "weekly",
+          "weekdays": [
+            2
+          ],
+          "times": [
+            "19:00"
+          ]
+        },
+        "startsAt": "2026-01-01T00:00:00.000Z",
+        "endsAt": null
+      },
+      "points": 2,
+      "repeatAlarm": false,
+      "repeatIntervalMinutes": 5,
+      "repeatCount": 3,
+      "lateAfterMinutes": null,
+      "active": true
+    }
+  ],
+  "ladder": [
+    {
+      "points": 10,
+      "name": "Choose dessert"
+    },
+    {
+      "points": 25,
+      "name": "Pick the movie"
+    },
+    {
+      "points": 50,
+      "name": "Stay up 30 minutes later"
+    },
+    {
+      "points": 100,
+      "name": "Day at the zoo"
+    }
+  ]
+}
